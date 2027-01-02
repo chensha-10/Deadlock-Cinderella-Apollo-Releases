@@ -1,38 +1,28 @@
-# 灰姑娘替换阿波罗 · Deadlock
+# Deadlock Mods · 异锁模组下载
 
-**角色 v2.2.2 · 中文原声 v1.3**　[下载本版](https://github.com/chensha-10/Deadlock-Cinderella-Apollo-Releases/releases/tag/v2.2.2) · [最新版本](https://github.com/chensha-10/Deadlock-Cinderella-Apollo-Releases/releases/latest) · [GameBanana](https://gamebanana.com/mods/764446)
+按英雄选择 MOD。点击封面查看安装说明，或直接下载下方的 VPK。
 
-这次更新修复了阿波罗在场时进入比赛后可能发生的动画系统闪退。已安装 v2.2 或 v2.2.1 的玩家请更换一体包或模型特效包。独立中文原声 v1.3 没有改动。
+Choose a hero below. Select the cover for installation instructions or download a VPK directly.
 
-| 选择 | 点击下载 VPK | 大小 |
-| --- | --- | ---: |
-| 模型、动作、特效和中文原声 | [01 · 一体包](https://github.com/chensha-10/Deadlock-Cinderella-Apollo-Releases/releases/download/v2.2.2/Cinderella_Apollo_AllInOne.vpk) | 194.09 MiB |
-| 保留游戏原声，替换外观、动作、特效、头像、图标和选角画面 | [02 · 模型与特效](https://github.com/chensha-10/Deadlock-Cinderella-Apollo-Releases/releases/download/v2.2.2/Cinderella_Apollo_Model_FX.vpk) | 138.10 MiB |
-| 保留游戏画面，替换中文语音与事件 | [03 · 仅中文原声](https://github.com/chensha-10/Deadlock-Cinderella-Apollo-Releases/releases/download/v2.2.2/Cinderella_Apollo_VoiceOnly.vpk) | 55.99 MiB |
+| [红蔷薇 × 岚梦 · Rosy for Haze](mods/haze/rosy/) | [灰姑娘 × 阿波罗 · Cinderella for Apollo](mods/apollo/cinderella/) |
+| :---: | :---: |
+| [![红蔷薇与蔷薇双枪](mods/haze/rosy/cover.jpg)](mods/haze/rosy/) | [![灰姑娘选人界面](mods/apollo/cinderella/cover.jpg)](mods/apollo/cinderella/) |
+| **[v2.8.1 更新说明](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/tag/haze-rosy-v2.8.1)** · [外观 ZIP](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/haze-rosy-v2.8.1/03_Rosy_Haze_Model_Motion_FX_Icons_v2.8.1.zip) | **[v2.2.5 更新说明](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/tag/v2.2.5)** · [GameBanana](https://gamebanana.com/mods/764446) |
+| 模型、动作与特效 · Visuals | 中文一体包单独启用 · Use alone |
+| [红蔷薇外观 VPK](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/haze-rosy-v2.8.1/Rosy_Haze_v2.8.1.vpk) | [中文一体包 All-in-One](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/v2.2.5/Cinderella_Apollo_AllInOne.vpk) |
+| 独立语音 · Optional voices | 分开安装 · Modular options |
+| [中文 CN](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/haze-rosy-v2.8.1/Rosy_Haze_Voice_CN_v1.3.vpk)　·　[英文 EN](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/haze-rosy-v2.8.1/Rosy_Haze_Voice_EN_v1.0.vpk) | [外观 Visuals](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/v2.2.5/Cinderella_Apollo_Model_FX.vpk)　·　[中文 CN](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/v2.2.2/Cinderella_Apollo_VoiceOnly.vpk)　·　[英文 EN](https://github.com/chensha-10/Deadlock-Mods-Releases/releases/download/v2.2.2/Cinderella_Apollo_VoiceOnly_EN_v1.0.vpk) |
 
-**一体包单独安装。** 需要分别开关画面和语音时可以同时启用 02 和 03。下载需要登录有仓库访问权限的账号。
+## 安装与切换
 
-## 本版变化
+1. 关闭游戏，在 Deadlock Mod Manager 中停用同一英雄的旧版和冲突包。
+2. 导入所选 VPK，启用并应用。若下载的是 ZIP，先解压，再选需要的 VPK。
+3. 同一英雄只启用一个外观包，语音可选一种。要恢复原版，关闭游戏，停用对应 MOD 并重新应用。
 
-- 换回游戏自带的动作图，调整动画骨架和手脚、武器跟随所用的骨骼编号。保留 v2.2 的原始网格、腿形、材质、贴图、时钟、发尾火焰、剑光和专武选角原画。
-- 303 段动作中的身体和剑轨迹与 v2.2 逐帧一致。手指改为分组抓握，发束和裙摆重新拟合。重击倒地、起身时部分裙角仍有偏差。额外眨眼保留在脱战站立待机中。
-- 一体包已完整播放两局曾发生闪退的比赛录像，使用者复测反馈未再闪退。独立模型特效包已完整解包核验，577 项画面资源和 1,807 项声音资源互不重叠，合并后与一体包逐字节一致。游戏更新后兼容性可能变化。
+Close Deadlock, disable older versions, then import and apply the selected VPKs in Deadlock Mod Manager. Use one visual mod and at most one voice pack per hero. The Apollo All-in-One already includes Chinese voices.
 
-## 安装与撤回
+[全部发布记录 · All releases](https://github.com/chensha-10/Deadlock-Mods-Releases/releases)　·　[红蔷薇校验值](mods/haze/rosy/SHA256SUMS.txt)　·　[灰姑娘校验值](mods/apollo/cinderella/SHA256SUMS.txt)
 
-1. 关闭《异锁》，在 Deadlock Mod Manager 中停用旧版本和其他覆盖阿波罗同类资源的 MOD。
-2. 导入需要的 VPK，启用并部署。在大本营选择阿波罗即可查看。
-3. 要恢复游戏原版，请关闭游戏，停用对应包后重新部署。
+GitHub 的 **Latest** 只代表本仓库最近发布的一款 MOD。请收藏上方各自的作品页。安装请使用上方链接，GitHub 自动生成的 **Source code** 压缩包不含 MOD。
 
-中文原声采用《白银之城》原录音，保留 251 条有声资源。没有对应台词的部分槽位保持静音。重击语音提高 3.5 dB，轻击提高 2.5 dB。
-
-<details>
-<summary>核对下载文件的 SHA-256</summary>
-
-~~~text
-a8ea9bb622530279ff9fe573e646d9ec54600564a58a9bfee42bd7ea686d38b8  Cinderella_Apollo_AllInOne.vpk
-a2df0703e3071c70fa7377c4a438f2b29b86979bbc7d43529040134631de18ff  Cinderella_Apollo_Model_FX.vpk
-689783fc9b82aa74f0ed2378204187ba83f0579eb7334eacf49e3d049f7b2206  Cinderella_Apollo_VoiceOnly.vpk
-~~~
-
-</details>
+MOD 制作 · [chensha-10](https://github.com/chensha-10)　/　角色与配音 · 《白银之城》Silver Palace　/　游戏 · Deadlock by Valve

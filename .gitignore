@@ -1,0 +1,15 @@
+# Publish installable files as GitHub Release assets.
+*.vpk
+*.zip
+*.7z
+*.blend*
+*.fbx
+*.glb
+*.psd
+*.wav
+*.mp4
+*.log
+.env*
+local-only/
+Thumbs.db
+.DS_Store
